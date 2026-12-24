@@ -1,0 +1,16 @@
+﻿student_id,name,age,gender,class,math_score,english_score,attendance_pct,city
+1,Asha,18,Female,12A,85,78,92,Chennai
+2,Ravi,19,Male,12B,72,81,88,Madurai
+3,Meena,,Female,12A,91,89,95,Coimbatore
+4,Arun,18,Male,12C,65,,76,Chennai
+5,Asha,18,Female,12A,85,78,92,Chennai
+6,Kiran,twenty,M,12B,58,70,60,Salem
+7,Nila,20,Female,12A,105,84,101,Madurai
+8,Dev,19,Male,12C,77,73,,Chennai
+9,Sara,17,female,12B,88,92,87,Tiruchirappalli
+10,Vikram,18,Male,12A,-5,66,82,Coimbatore
+11,Isha,19,Female,12B,79,105,91,Madurai
+12,Manoj,18,Male,12C,68,74,85,Chennai
+13,Leela,21,Female,12A,92,88,110,Salem
+14,Hari,18,Male,12B,73,69,78,Coimbatore
+15,Nandini,17,Female,12C,84,90,93,Madurai
